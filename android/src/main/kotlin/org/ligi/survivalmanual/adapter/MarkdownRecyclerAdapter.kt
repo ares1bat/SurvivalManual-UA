@@ -9,6 +9,9 @@ import android.text.method.LinkMovementMethod
 import android.text.style.ClickableSpan
 import android.text.style.QuoteSpan
 import android.text.style.URLSpan
+import android.text.style.RelativeSizeSpan
+import androidx.core.content.res.ResourcesCompat
+import org.ligi.survivalmanual.ui.AresTypefaceSpan
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -94,6 +97,12 @@ class MarkdownRecyclerAdapter(val list: List<String>,
         urls.forEach { makeLinkClickable(spannable, it) }
 
         replaceQuoteSpans(ctx, spannable)
+        ResourcesCompat.getFont(ctx, R.font.inter)?.let { text.typeface = it }
+        ResourcesCompat.getFont(ctx, R.font.oswald)?.let { oswald ->
+            spannable.getSpans(0, spannable.length, RelativeSizeSpan::class.java).forEach {
+                spannable.setSpan(AresTypefaceSpan(oswald), spannable.getSpanStart(it), spannable.getSpanEnd(it), Spannable.SPAN_EXCLUSIVE_EXCLUSIVE)
+            }
+        }
         text.text = spannable
         text.movementMethod = LinkMovementMethod.getInstance()
     }

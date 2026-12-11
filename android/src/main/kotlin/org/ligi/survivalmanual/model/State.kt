@@ -29,7 +29,7 @@ object State : KotprefModel() {
             sharedPreferences.getString(preference_key_fontsize.string(), DEFAULT_FONT_SIZE_STRING)
                     ?: DEFAULT_FONT_SIZE_STRING
 
-    fun nightModeString(): String? = sharedPreferences.getString(preference_key_nightmode.string(), "system")
+    fun nightModeString(): String? = sharedPreferences.getString(preference_key_nightmode.string(), "night")
 
     fun getNightMode() = when (nightModeString()) {
         "day" -> AppCompatDelegate.MODE_NIGHT_NO

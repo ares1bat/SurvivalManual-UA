@@ -20,3 +20,14 @@
 Це демонстраційна версія: інформація довідкова. Програмний код поширюється за ліцензією **GNU GPL v3**, як і оригінал. Ілюстрації — з FM 3-05.70 та оригінального вікі-проєкту.
 
 Слава Україні!
+
+### Джерела розділу «Безпека від дронів» (відкриті, демо)
+
+- Міноборони України: [Як військовим захиститися від FPV — курс в Армія+](https://mod.gov.ua/news/yak-viiskovym-zakhystytysia-vid-fpv-v-armiia-zapustyly-novyi-kurs) (16.10.2026).
+- АрміяInform: [Як не стати мішенню для FPV-дрона](https://armyinform.com.ua/2026/10/16/yak-ne-staty-mishennyu-dlya-fpv-drona-v-armiya-zapustyly-novyj-kurs-dlya-vijskovyh/).
+- Сили ТрО ЗСУ: [Вберегтися від ворожих дронів: поради піхоті](https://tro.mil.gov.ua/vberegtysya-vid-vorozhyh-droniv-porady-pihoti/) (2023).
+- Радіо Свобода (Донбас Реалії): [Двобій із FPV-дроном](https://www.radiosvoboda.org/a/fpv-dron-proty-pikhotyntsya-shcho-robyty/33400933.html).
+- ДСНС: [Міна-пелюстка: що потрібно знати](https://nmc.dsns.gov.ua/kyiv/news/ostanni-novini/mina-peliustka-shho-potribno-znati); [Мінування за допомогою дронів](https://nmc.dsns.gov.ua/ks/news/ostanni-novini/minuvannia-za-dopomogoiu-droniv-pravila-bezpecnogo-peresuvannia-vzimku).
+- Проєкт «Арес»: [ares1bat.github.io/ares-160-ombr](https://ares1bat.github.io/ares-160-ombr/).
+
+> Розділ про дрони — демо, збірка з відкритих джерел, не перевірена інструктором чи медиком.

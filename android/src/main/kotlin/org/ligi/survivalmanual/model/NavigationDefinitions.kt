@@ -16,18 +16,20 @@ data class NavigationEntryWithId(val id: Int,
 
 val navigationEntryMap = arrayOf(
         NavigationEntry("Introduction", R.string.introduction, R.drawable.ic_info_outline),
+        NavigationEntry("Ares", R.string.ares, R.drawable.ic_people),
         NavigationEntry("Medicine", R.string.basic_medicine, R.drawable.ic_healing),
-        NavigationEntry("AirRaid", R.string.air_raid, R.drawable.ic_security),
+        NavigationEntry("Drones", R.string.drones, R.drawable.ic_remove_red_eye),
         NavigationEntry("Mines", R.string.mines, R.drawable.ic_warning),
-        NavigationEntry("Blackout", R.string.blackout, R.drawable.ic_power),
-        NavigationEntry("Kits", R.string.kits, R.drawable.ic_business_center),
-        NavigationEntry("Psychology", R.string.psychology, R.drawable.ic_psychology),
-        NavigationEntry("Water", R.string.water, R.drawable.ic_local_drink),
-        NavigationEntry("Cold", R.string.cold, R.drawable.ic_ac_unit),
         NavigationEntry("Shelter", R.string.shelter, R.drawable.ic_store),
+        NavigationEntry("AirRaid", R.string.air_raid, R.drawable.ic_security),
+        NavigationEntry("Cold", R.string.cold, R.drawable.ic_ac_unit),
+        NavigationEntry("Water", R.string.water, R.drawable.ic_local_drink),
         NavigationEntry("Fire", R.string.fire, R.drawable.ic_whatshot),
         NavigationEntry("DirectionFinding", R.string.directionfinding, R.drawable.ic_explore),
         NavigationEntry("Signaling", R.string.signaling, R.drawable.ic_flag),
+        NavigationEntry("Psychology", R.string.psychology, R.drawable.ic_psychology),
+        NavigationEntry("Blackout", R.string.blackout, R.drawable.ic_power),
+        NavigationEntry("Kits", R.string.kits, R.drawable.ic_business_center),
         NavigationEntry("Credits", R.string.credits, R.drawable.ic_star)
 ).mapIndexed(::NavigationEntryWithId)
 

@@ -6,5 +6,8 @@
     android:layout_height="?attr/actionBarSize"
     android:background="@drawable/toolbar_bg"
     android:theme="@style/ToolbarStyle"
+    app:logo="@drawable/ares_chevron"
+    app:titleTextAppearance="@style/AresTitle"
+    app:subtitleTextAppearance="@style/AresSubtitle"
     app:layout_scrollFlags="scroll|enterAlways|snap"
     app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />

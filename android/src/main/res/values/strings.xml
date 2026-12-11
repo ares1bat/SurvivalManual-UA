@@ -1,19 +1,21 @@
 <resources>
-    <string name="app_name">Посібник виживання UA (демо)</string>
+    <string name="app_name">Арес. Посібник виживання (демо)</string>
     <string name="drawer_open">відкрити меню</string>
     <string name="drawer_close">закрити меню</string>
 
     <!-- Розділи -->
     <string name="introduction">Вступ</string>
-    <string name="air_raid">Повітряна тривога й обстріли</string>
+    <string name="ares">Проєкт «Арес» · 1512</string>
+    <string name="drones">Безпека від дронів</string>
+    <string name="air_raid">Обстріли й повітряна тривога</string>
     <string name="mines">Мінна небезпека</string>
     <string name="basic_medicine">Домедична допомога (MARCH)</string>
-    <string name="kits">Тривожна валіза</string>
-    <string name="blackout">Блекаут</string>
+    <string name="kits">Тривожна валіза (цивільним)</string>
+    <string name="blackout">Блекаут вдома (цивільним)</string>
     <string name="psychology">Психологія і стрес</string>
     <string name="water">Вода</string>
     <string name="cold">Холод і зима</string>
-    <string name="shelter">Укриття в полі</string>
+    <string name="shelter">Укриття та позиції</string>
     <string name="fire">Вогонь</string>
     <string name="directionfinding">Орієнтування без GPS</string>
     <string name="signaling">Сигнали</string>
@@ -32,7 +34,7 @@
     <string name="help_title">Довідка</string>
     <string name="help_text">
         <![CDATA[
-        Офлайн-посібник з виживання (ДЕМО) v$VERSION, адаптований для умов війни в Україні. Основа — польовий статут FM 3-05.70 (FM 21-76) та відкритий застосунок
+        Офлайн-посібник з виживання «Арес» (ДЕМО) v$VERSION для піхотинця 160 ОМБр, у межах проєкту «Арес» (<a href="https://ares1bat.github.io/ares-160-ombr/">сайт</a>, гаряча лінія МОУ 1512). Тексти не перевірені медиком чи інструктором. Основа — польовий статут FM 3-05.70 (FM 21-76) та відкритий застосунок
         <a href="https://github.com/ligi/SurvivalManual">Survival Manual</a> (ligi). Вихідний код адаптації:
         <a href="https://github.com/ares1bat/SurvivalManual-UA">GitHub</a>.<br/>
         Інформація має довідковий характер і не замінює статути та настанови ЗСУ, рекомендації ДСНС і практичне навчання.<br/>
