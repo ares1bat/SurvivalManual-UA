@@ -18,20 +18,20 @@ class TheSurvivalActivityLaunchAfterSetup {
 
     @Test
     fun thatWeCanLaunchWithTools() {
-        State.lastVisitedURL = "Tools"
+        State.lastVisitedURL = "Water"
 
         activityScenarioRule.scenario.recreate()
 
-        verifyCorrectSubtitle("Tools")
+        verifyCorrectSubtitle("Water")
     }
 
     @Test
     fun thatWeCanLaunchWithPower() {
-        State.lastVisitedURL = "Power"
+        State.lastVisitedURL = "Blackout"
 
         activityScenarioRule.scenario.recreate()
 
-        verifyCorrectSubtitle("Power")
+        verifyCorrectSubtitle("Blackout")
     }
 
 

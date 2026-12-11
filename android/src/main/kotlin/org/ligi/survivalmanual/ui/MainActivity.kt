@@ -175,7 +175,7 @@ class MainActivity : BaseActivity() {
                 } else if (adapter is SearchResultRecyclerAdapter) {
                     adapter.changeTerm(searchTerm)
                     adapter.showToastWhenListIsEmpty()
-                    if (survivalContent.getMarkdown(currentUrl)!!.contains(searchTerm)) {
+                    if ((survivalContent.getMarkdown(currentUrl) ?: "").contains(searchTerm)) {
                         mainBinding.mainContentRecycler.adapter = MarkdownRecyclerAdapter(textInput, imageWidth(), onURLClick)
                         State.searchTerm = searchTerm
                     }
@@ -209,13 +209,13 @@ class MainActivity : BaseActivity() {
 
             menu_print to {
                 AlertDialog.Builder(this)
-                        .setSingleChoiceItems(arrayOf("This chapter", "Everything"), 0, null)
-                        .setTitle("Print")
+                        .setSingleChoiceItems(arrayOf(getString(string.print_this_chapter), getString(string.print_everything)), 0, null)
+                        .setTitle(string.print)
                         .setPositiveButton(android.R.string.ok) { dialog, _ ->
                             val text = when ((dialog as AlertDialog).listView.checkedItemPosition) {
-                                0 -> convertMarkdownToHtml(survivalContent.getMarkdown(currentUrl)!!)
+                                0 -> convertMarkdownToHtml((survivalContent.getMarkdown(currentUrl) ?: ""))
                                 else -> navigationEntryMap.joinToString("<hr/>") {
-                                    convertMarkdownToHtml(survivalContent.getMarkdown(it.entry.url)!!)
+                                    convertMarkdownToHtml((survivalContent.getMarkdown(it.entry.url) ?: ""))
                                 }
                             }
 
@@ -250,14 +250,14 @@ class MainActivity : BaseActivity() {
     @TargetApi(19)
     private fun createWebPrintJob(webView: WebView) {
         val printManager = getSystemService(Context.PRINT_SERVICE) as PrintManager
-        val jobName = getString(string.app_name) + " Document"
+        val jobName = getString(string.app_name) + " " + getString(string.print_document)
 
         val printAdapter = createPrintDocumentAdapter(webView, jobName)
         try {
             printManager.print(jobName, printAdapter, PrintAttributes.Builder().build())
         } catch (iae: IllegalArgumentException) {
             AlertDialog.Builder(this)
-                    .setMessage("Problem printing: " + iae.message)
+                    .setMessage(getString(string.print_problem) + " " + iae.message)
                     .setPositiveButton(android.R.string.ok, null)
                     .show()
         }
@@ -335,4 +335,4 @@ class MainActivity : BaseActivity() {
 }
 
 fun Context.openInBrowser(uri: Uri) =
-    startActivity(Intent.createChooser(Intent(Intent.ACTION_VIEW, uri), "Open in browser"))
+    startActivity(Intent.createChooser(Intent(Intent.ACTION_VIEW, uri), getString(org.ligi.survivalmanual.R.string.open_in_browser)))

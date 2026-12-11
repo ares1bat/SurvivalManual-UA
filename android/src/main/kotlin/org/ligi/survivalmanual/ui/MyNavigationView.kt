@@ -23,7 +23,7 @@ class MyNavigationView(context: Context, attrs: AttributeSet) : NavigationView(c
             }
         }
 
-        val submenu = menu.addSubMenu("Appendix")
+        val submenu = menu.addSubMenu(context.getString(org.ligi.survivalmanual.R.string.appendix))
 
         listedItems.filter { it.entry.isAppendix }.forEach {
             submenu.add(0, it.id, Menu.NONE, context.getString(it.entry.titleRes))
