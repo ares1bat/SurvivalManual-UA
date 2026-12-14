@@ -13,6 +13,7 @@
     <string name="evacuation">Евакуація</string>
     <string name="comms_discipline">Дисципліна зв\'язку</string>
     <string name="heat">Спека</string>
+    <string name="weather">Погода та небезпеки</string>
     <string name="air_raid">Обстріли й повітряна тривога</string>
     <string name="mines">Мінна небезпека</string>
     <string name="basic_medicine">Домедична допомога (MARCH)</string>

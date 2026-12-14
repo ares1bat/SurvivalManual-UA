@@ -25,6 +25,7 @@ val navigationEntryMap = arrayOf(
         NavigationEntry("Evacuation", R.string.evacuation, R.drawable.ic_directions_boat),
         NavigationEntry("CommsDiscipline", R.string.comms_discipline, R.drawable.ic_phone_android),
         NavigationEntry("Heat", R.string.heat, R.drawable.ic_wb_sunny),
+        NavigationEntry("Weather", R.string.weather, R.drawable.ic_wb_sunny),
         NavigationEntry("Mines", R.string.mines, R.drawable.ic_warning),
         NavigationEntry("Shelter", R.string.shelter, R.drawable.ic_store),
         NavigationEntry("AirRaid", R.string.air_raid, R.drawable.ic_security),
