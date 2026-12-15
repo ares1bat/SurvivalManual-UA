@@ -2,28 +2,31 @@
 
 ![](assets/banner.png)
 
+<p align="center">
+  <a href="https://github.com/ares1bat/SurvivalManual-UA/releases/tag/v0.3.1"><img alt="Release v0.3.1" src="https://img.shields.io/badge/release-v0.3.1%20(504)-EA9A32?style=for-the-badge&logo=android&logoColor=white&labelColor=0A0602"></a>
+  <img alt="Offline" src="https://img.shields.io/badge/offline-100%25-89827D?style=for-the-badge&labelColor=0A0602">
+  <img alt="No telemetry" src="https://img.shields.io/badge/telemetry-none-89827D?style=for-the-badge&labelColor=0A0602">
+  <a href="COPYING"><img alt="GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-89827D?style=for-the-badge&labelColor=0A0602"></a>
+  <a href="https://t.me/Ares160ombr"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@Ares160ombr-BF0201?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0A0602"></a>
+</p>
+
+> **📱 «Арес. Посібник виживання»** — основна лінія застосунку проєкту [«Арес»](https://github.com/ares1bat). Актуальна версія — **[v0.3.1](https://github.com/ares1bat/SurvivalManual-UA/releases/tag/v0.3.1)** (23 розділи, офлайн-інструменти, mesh-чат PoC). *Offline Android field survival guide, part of Project Ares.*
+>
+> **Зміст:** [Розділи](#розділи-демо) · [Дизайн](#дизайн) · [Що нового](#що-нового-у-v03-ares) · [CHANGELOG](CHANGELOG.md) · [Політика конфіденційності](PRIVACY_POLICY.md) · [База знань](https://github.com/ares1bat/ares-docs) · [Сайт](https://ares1bat.github.io/ares-160-ombr/)
+
+
+
 Офлайн-посібник з виживання для Android, **адаптований до реалій війни в Україні** й українською мовою. Працює без інтернету — під час блекауту, у полі чи за відсутності зв'язку.
 
-> ⚠️ **Це демо-версія (v0.3-ares).** Інформація має **довідковий характер** і **не замінює** статути, настанови та накази ЗСУ, рекомендації ДСНС і МОЗ та практичне навчання з інструктором.
+> ⚠️ **Це демо-версія (v0.3.1).** Інформація має **довідковий характер** і **не замінює** статути, настанови та накази ЗСУ, рекомендації ДСНС і МОЗ та практичне навчання з інструктором.
 
 Це форк відкритого застосунку [ligi/SurvivalManual](https://github.com/ligi/SurvivalManual) (GPL-3.0), що базується на публічному польовому статуті Армії США [FM 3-05.70 (FM 21-76)](https://fas.org/irp/doddir/army/fm3-05-70.pdf).
 
 ## Розділи демо
 
-1. Вступ (екстрені номери 112/101/102/103/104)
-2. Домедична допомога (MARCH, без дозувань ліків)
-3. Повітряна тривога й обстріли
-4. Мінна небезпека (не чіпай — познач — повідом)
-5. Блекаут
-6. Тривожна валіза
-7. Психологія і стрес
-8. Вода
-9. Холод і зима
-10. Укриття в полі
-11. Вогонь
-12. Орієнтування без GPS
-13. Сигнали
-14. Джерела та ліцензія
+23 розділи (v0.3.1): Вступ · Перші 60 секунд · Проєкт «Арес» · Домедична допомога (MARCH) · Безпека від дронів · РХБ-захист · Цифрова безпека у війні · Евакуація · Дисципліна зв'язку · Спека · Погода та небезпеки · Мінна небезпека · Укриття в полі · Повітряна тривога й обстріли · Холод і зима · Вода · Вогонь · Орієнтування без GPS · Сигнали · Психологія і стрес · Блекаут · Тривожна валіза · Джерела та ліцензія.
+
+Плюс розділ **«Інструменти»** (офлайн): таймер турнікета, метроном СЛР, картки, калькулятор UTM, чеклісти, mesh-чат PoC.
 
 Оригінальні розділи про пустелю, тропіки, море, їжу, рослини, тварин, маскування тощо в демо не включено — вони можуть з'явитися в наступних версіях.
 
